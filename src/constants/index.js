@@ -36,10 +36,10 @@ export const navLinks = [
     id: "work",
     title: "Work",
   },
-  {
-    id: "certificates",
-    title: "Certificates",
-  },
+  // {
+  //   id: "certificates",
+  //   title: "Certificates",
+  // },
   {
     id: "projects",
     title: "Projects",
@@ -122,71 +122,103 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Cloud Migration Intern ",
-    company_name: "Mark and Space",
-    icon: markspace,
-    iconBg: "#383E56",
-    date: "June 2021 - July 2021",
-    points: [
-      "Contributed to cloud migration initiative",
-      "Utilized AWS services (EC2, S3, RDS) for infrastructure development",
-      "Conducted application compatibility assessments",
-      "Developed and executed migration plans",
-      "Employed scripting for automation",
-    ],
-  },
-  {
-    title: "Software Analyst Intern",
-    company_name: "Cognizant",
-    icon: cognizant,
-    iconBg: "#E6DEDD",
-    date: "Feb 2022 - Jul 2022",
-    points: [
-      "Developed web applications using JavaScript, React, and Python frameworks.",
-      "Implemented front-end and back-end logic to create interactive user interfaces.",
-      "Managed cloud infrastructure on AWS, including deployment and scaling.",
-      "Utilized SQL for data management and manipulation in database systems.",
-      "Collaborated with teams to design, develop, and deploy applications.",
-    ],
-  },
-  {
-    title: "MERN Stack  Developer",
+    title: "Frontend Developer",
     company_name: "Tata Consultancy Services",
     icon: tcs,
     iconBg: "#383E56",
-    date: "Jul 2022 - Present",
-    points: [
-      "Developed complex web applications in the life sciences industry using React, Node.js, and MongoDB to address specific domain challenges.",
-      "Implemented data-driven solutions leveraging MongoDB to store, manage, and analyze life science data, ensuring data integrity and privacy.",
-      "Deployed and managed scalable applications on AWS cloud infrastructure, optimizing performance and cost-efficiency for life science workloads.",
-      "Collaborated with life science domain experts to translate complex scientific requirements into robust software solutions.",
-      "Adhered to industry regulations and compliance standards (e.g., HIPAA, GDPR) in handling sensitive patient data and research information.",
-    ],
+    date: "Feb 2022 - Present",
+    points: ["Engineered a document-based search engine handling 100M+ documents, improving scalability and reducing page load times by ~35%, while ensuring SEO-friendly UI performance."],
   },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Designed and deployed custom APIs on AWS OpenSearch, optimizing enterprise-level search and cutting data retrieval latency by 40%."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Built Typeahead (autocomplete) components with personalized recent searches, increasing search efficiency by 50% and boosting user engagement by 20%."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Secured backend APIs and sensitive data with Azure AD Groups and MSAL (OAuth SSO), achieving 100% compliance with enterprise security standards."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Automated Azure Cosmos DB workflows using configurable scripts, reducing manual data promotion effort by 70% across Dev, QA, and Prod environments."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Implemented scalable file storage using AWS S3 with automated uploads and optimized access management, lowering file delivery latency by 30%."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Integrated CI/CD pipelines (Webpack, GitHub Actions) to automate builds, testing, and deployments, reducing release cycles from 2 weeks to 3 days."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Delivered responsive, modular UI with React.js, TypeScript, MUI, and Bootstrap, ensuring WCAG accessibility compliance and supporting 100% cross-device compatibility."],
+  },
+  {
+    // title: "Frontend Developer",
+    // company_name: "Tata Consultancy Services",
+    icon: tcs,
+    iconBg: "#383E56",
+    // date: "Feb 2022 - Present",
+    points: ["Collaborated in Agile teams, driving sprint planning, code reviews, and feature demos, contributing to 95% on-time delivery of high-quality features."],
+  },
+  
 ];
 
 const educations = [
   {
     title: "12th - PCM",
-    organization_name: "Notre Dame School",
+    organization_name: "Motherland Public School Shamli",
     icon: nds,
     iconBg: "#383E56",
     date: "2018",
   },
-  {
-    title: "B.Tech (Electronics and Communication Engineering)",
-    organization_name: "JayPee Institute of Information Technology",
-    icon: jiit,
-    iconBg: "#E6DEDD",
-    date: "2022",
-  },
-  {
-    title: "M.Tech (Software Engineering)",
-    organization_name: "Birla Institute Of Technology and Science",
+   {
+    title: "Bachelor of Computer Application",
+    organization_name: "Silver Bells Institute for Higher Education, Shamli",
     icon: bits,
     iconBg: "#383E56",
-    date: "2025",
+    date: "2021",
   },
+  {
+    title: "Master of Computer Application",
+    organization_name: "Jamia Hamdard, New Delhi",
+    icon: jiit,
+    iconBg: "#E6DEDD",
+    date: "2024-2026 (Pursuing)",
+  },
+ 
 ];
 
 const certificates = [

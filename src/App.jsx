@@ -23,7 +23,7 @@ const App = () => {
         <About />
         <Tech/>
         <Experience />
-        <Certificates />
+        {/* <Certificates /> */}
         <Projects />
         <Education/>
         <div className="relative z-0">

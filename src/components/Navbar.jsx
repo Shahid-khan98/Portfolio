@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { styles } from "../styles";
 import { navLinks } from "../constants";
 import { logo, menu, close } from "../assets";
-
+import sLogo from "../assets/sLogo.jpeg";
 const Navbar = () => {
   const [active, setActive] = useState("");
   const [toggle, setToggle] = useState(false);
@@ -22,9 +22,9 @@ const Navbar = () => {
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt="logo" className="w-9 h-9 object-contain " />
+          <img src={sLogo} alt="logo" className="w-9 h-9 object-contain " />
           <p className="text-white text-[18px] font-bold cursor-pointer ">
-            Rohit Singh
+            Shahid khan
           </p>
         </Link>
         <ul className="list-none hidden lg:flex flex-row gap-10">
@@ -72,7 +72,7 @@ const Navbar = () => {
 
         </div>
         <a
-        href="https://drive.google.com/file/d/1gHodWRxTiEi4_l0C1tH9saYhbH77YPle/view?usp=sharing"
+        href="https://drive.google.com/file/d/1NlYEpqfEjXzGO7pQ9LgoylmIel_3xe3S/view?usp=drive_link"
         target="_blank"
         class="bg-white text-black rounded-3xl p-1 ml-2 hover:bg-red-500 whitespace-nowrap"
       >

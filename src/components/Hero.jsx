@@ -2,7 +2,7 @@ import React from "react";
 import { styles } from "../styles";
 import "./Hero.css";
 import { ComputersCanvas } from "./canvas";
-import Rohit from "../assets/Rohit.jpeg";
+import MYPHOTO from "../assets/MYPHOTO.jpeg";
 const Hero = () => {
   function changeBorderColor() {
     const button = document.getElementById("myButton");
@@ -23,17 +23,17 @@ const Hero = () => {
         <div class="flex flex-col md:flex-row items-center">
           <img
             class=" animated-border object-contain flex rounded-full sm:w-[250px] w-[200px] mr-4"
-            src={Rohit}
+            src={MYPHOTO}
             id="myButton"
             alt="title"
           />
           <div>
             <h1 className={`${styles.heroHeadText} text-white`}>
-              Hi, I'm <span class="text-[#34eb80]">Rohit</span>
+              Hi, I'm <span class="text-[#34eb80]">Shahid khan</span>
             </h1>
             <p class={`${styles.heroSubText} mt-2 text-white-100`}>
-              A MERN Stack Developer <br class="sm:block hidden" /> with
-              experience of 3+ years in ReactJS, Javascript, NodeJS and NextJS.
+              A Frontend Developer <br class="sm:block hidden" /> with
+              experience of 3+ years in ReactJS, Javascript and NextJS.
             </p>
           </div>
         </div>
